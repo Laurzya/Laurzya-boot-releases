@@ -6,5 +6,9 @@
   "deb": {
     "file": "1.2.4/laurzya-boot_1.2.4_amd64.deb",
     "sha256": "f3e4fec1e9c24603158dfa8015bbd7500bc39594b1413188c03b83e2283b1312"
+  },
+  "exe": {
+    "file": "1.2.4/laurzya-boot_1.2.4_x64-setup.exe",
+    "sha256": "e7a327c7ca28e43573c0e2e0cad09a4cb3d910460df1fb5811508ddd9e6ce922"
   }
 }
