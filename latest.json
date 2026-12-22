@@ -1,14 +1,10 @@
 {
-  "version": "1.2.3",
-  "notes": "### Changement\n- L'option « Compte local » pour Windows est retirée : Windows 11 demande toujours un compte Microsoft malgré elle.",
-  "notes_en": "### Change\n- The Windows “Local account” option has been removed: Windows 11 still asks for a Microsoft account despite it.",
-  "notes_es": "### Cambio\n- Se ha retirado la opción «Cuenta local» de Windows: Windows 11 sigue pidiendo una cuenta de Microsoft a pesar de ella.",
+  "version": "1.2.4",
+  "notes": "### Dernières versions des distributions\n- Linux Mint 27, Debian 13.8 et GParted 1.8.1-6.\n- Le téléchargement de Debian, dont l'ancien lien ne marchait plus, est réparé.\n- GParted est maintenant vérifié par SHA256.",
+  "notes_en": "### Latest distribution versions\n- Linux Mint 27, Debian 13.8 and GParted 1.8.1-6.\n- The Debian download, whose old link no longer worked, is fixed.\n- GParted is now verified with SHA256.",
+  "notes_es": "### Últimas versiones de las distribuciones\n- Linux Mint 27, Debian 13.8 y GParted 1.8.1-6.\n- Se ha reparado la descarga de Debian, cuyo enlace antiguo ya no funcionaba.\n- GParted ahora se verifica con SHA256.",
   "deb": {
-    "file": "1.2.3/laurzya-boot_1.2.3_amd64.deb",
-    "sha256": "1c3238f1dcfc1e7aa1703b04de947356cb3e41affbe401bac09b4f3ef4a785f3"
-  },
-  "exe": {
-    "file": "1.2.3/laurzya-boot_1.2.3_x64-setup.exe",
-    "sha256": "07f7ba37ac54ec405be805c3f982fb27f4960c76ca462603aa24d400882fdd2c"
+    "file": "1.2.4/laurzya-boot_1.2.4_amd64.deb",
+    "sha256": "f3e4fec1e9c24603158dfa8015bbd7500bc39594b1413188c03b83e2283b1312"
   }
 }
