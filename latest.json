@@ -6,5 +6,9 @@
   "deb": {
     "file": "1.2.5/laurzya-boot_1.2.5_amd64.deb",
     "sha256": "7ba21e67152454f4f432602a7014d4b8a8969b52724b1e2236202a2c7cdfab2d"
+  },
+  "exe": {
+    "file": "1.2.5/laurzya-boot_1.2.5_x64-setup.exe",
+    "sha256": "0864d703448e96b5ac9e4e9dc97b4f9792694196ffa716f61b50c3d771fa4517"
   }
 }
