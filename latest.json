@@ -1,14 +1,10 @@
 {
-  "version": "1.2.4",
-  "notes": "### Dernières versions des distributions\n- Linux Mint 27, Debian 13.8 et GParted 1.8.1-6.\n- Le téléchargement de Debian, dont l'ancien lien ne marchait plus, est réparé.\n- GParted est maintenant vérifié par SHA256.",
-  "notes_en": "### Latest distribution versions\n- Linux Mint 27, Debian 13.8 and GParted 1.8.1-6.\n- The Debian download, whose old link no longer worked, is fixed.\n- GParted is now verified with SHA256.",
-  "notes_es": "### Últimas versiones de las distribuciones\n- Linux Mint 27, Debian 13.8 y GParted 1.8.1-6.\n- Se ha reparado la descarga de Debian, cuyo enlace antiguo ya no funcionaba.\n- GParted ahora se verifica con SHA256.",
+  "version": "1.2.5",
+  "notes": "### Debian toujours à jour\n- Boot trouve tout seul la dernière version de Debian : le téléchargement ne casse plus quand une nouvelle version sort.",
+  "notes_en": "### Debian always up to date\n- Boot now finds the latest Debian version by itself: the download no longer breaks when a new version comes out.",
+  "notes_es": "### Debian siempre al día\n- Boot encuentra por sí solo la última versión de Debian: la descarga ya no falla cuando sale una nueva versión.",
   "deb": {
-    "file": "1.2.4/laurzya-boot_1.2.4_amd64.deb",
-    "sha256": "f3e4fec1e9c24603158dfa8015bbd7500bc39594b1413188c03b83e2283b1312"
-  },
-  "exe": {
-    "file": "1.2.4/laurzya-boot_1.2.4_x64-setup.exe",
-    "sha256": "e7a327c7ca28e43573c0e2e0cad09a4cb3d910460df1fb5811508ddd9e6ce922"
+    "file": "1.2.5/laurzya-boot_1.2.5_amd64.deb",
+    "sha256": "7ba21e67152454f4f432602a7014d4b8a8969b52724b1e2236202a2c7cdfab2d"
   }
 }
