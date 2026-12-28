@@ -1,0 +1,14 @@
+{
+  "version": "1.3.0",
+  "notes": "### Plus de sécurité pour ta clé\n- Si la clé a été échangée après ta confirmation, Boot refuse de l'effacer.\n- Ventoy est refusé si son empreinte ne peut pas être vérifiée.\n- Boot existe maintenant aussi pour FreeBSD et OpenBSD.",
+  "notes_en": "### Safer for your drive\n- If the drive was swapped after you confirmed, Boot refuses to erase it.\n- Ventoy is refused if its checksum cannot be verified.\n- Boot is now also available for FreeBSD and OpenBSD.",
+  "notes_es": "### Más seguro para tu memoria\n- Si la memoria se cambió después de tu confirmación, Boot se niega a borrarla.\n- Ventoy se rechaza si no se puede verificar su huella.\n- Boot ya está disponible también para FreeBSD y OpenBSD.",
+  "deb": {
+    "file": "1.3.0/laurzya-boot_1.3.0_amd64.deb",
+    "sha256": "4e19796f45f6cc15ed207ac5f0ad5f5f6e0bfbb521234f474e919c6d33a09587"
+  },
+  "rpm": {
+    "file": "1.3.0/laurzya-boot-1.3.0-1.x86_64.rpm",
+    "sha256": "1784de20adf3f3d466204bbdc4b1f1b4b5cc8ecc73a82907a5a5f02fdb810c75"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": "1.3.0",
+  "notes": "### Boot pour FreeBSD\n- Pas encore essayé avec une vraie clé USB ni une vraie ISO Windows : utilise une clé que tu peux effacer.",
+  "notes_en": "### Boot for FreeBSD\n- Not yet tested with a real USB stick or a real Windows ISO: use a stick you can erase.",
+  "notes_es": "### Boot para FreeBSD\n- Aún no se ha probado con una memoria USB real ni con una ISO de Windows real: usa una memoria que puedas borrar.",
+  "pkg": {
+    "file": "1.3.0/laurzya-boot-1.3.0-freebsd-amd64.pkg",
+    "sha256": "7cd8f202f2a7f13ae85efe0089733b7876d0e6d0e5fbb69eba2570c2b7be1eca"
+  }
+}
