@@ -1,0 +1,18 @@
+{
+  "version": "1.3.1",
+  "notes": "### Nouveautés\n- L'éditeur affiché dans les informations de l'application est maintenant « Laurzya » partout.",
+  "notes_en": "### What’s new\n- The publisher shown in the application details is now “Laurzya” everywhere.",
+  "notes_es": "### Novedades\n- El editor que aparece en los datos de la aplicación es ahora «Laurzya» en todas partes.",
+  "deb": {
+    "file": "1.3.1/laurzya-boot_1.3.1_amd64.deb",
+    "sha256": "c9dd05c7062d68a3ff617161b3cd4cf606258c66c03f570c2bb548526c01d79f"
+  },
+  "rpm": {
+    "file": "1.3.1/laurzya-boot-1.3.1-1.x86_64.rpm",
+    "sha256": "48daa2b135594d8f8cd86facef0f01ecfedee8b71e0155a661f31ad46bf1fc07"
+  },
+  "dmg": {
+    "file": "1.3.1/laurzya-boot_1.3.1_universal.dmg",
+    "sha256": "fdeec0b1b15f4b3ed16967a6c726c3607c52765b70b6b567e0f99ff4e6844524"
+  }
+}

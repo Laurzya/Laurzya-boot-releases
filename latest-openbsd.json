@@ -1,0 +1,10 @@
+{
+  "version": "1.3.1",
+  "notes": "### Nouveautés\n- L'éditeur affiché dans les informations de l'application est maintenant « Laurzya » partout.",
+  "notes_en": "### What’s new\n- The publisher shown in the application details is now “Laurzya” everywhere.",
+  "notes_es": "### Novedades\n- El editor que aparece en los datos de la aplicación es ahora «Laurzya» en todas partes.",
+  "tgz": {
+    "file": "1.3.1/laurzya-boot-1.3.1.tgz",
+    "sha256": "68097004214ebf5c73a6d6451652d5ef20d16a6072de15ea8cc256a0b5c9c4dc"
+  }
+}
