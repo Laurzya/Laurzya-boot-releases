@@ -3,7 +3,7 @@
 Créateur de clé USB multiboot de la gamme [Laurzya](https://laurzya.com) : une seule clé pour démarrer
 Debian, Fedora, Linux Mint, Ubuntu MATE, CachyOS, GParted… ou tes propres ISO. Debian, Fedora, Windows, FreeBSD et OpenBSD.
 
-Dernière version : **1.3.1** (français, anglais, espagnol ; Debian, Fedora, FreeBSD, OpenBSD). Windows 10 / 11 reste en 1.2.5 pour l'instant.
+Dernière version : **1.3.1** (français, anglais, espagnol ; Debian, Fedora, Mac, FreeBSD), **1.3.2** pour Windows et OpenBSD.
 L'application propose ensuite ses mises à jour, sauf sous OpenBSD.
 
 **Debian / Laurzya Linux**
