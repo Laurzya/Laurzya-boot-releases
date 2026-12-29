@@ -36,8 +36,8 @@ su -m root -c "pkg install -y webkit2-gtk_41 gtk3 xdg-utils polkit && pkg add -f
 
 **OpenBSD 8.0** (paquet non signé)
 ```
-ftp https://raw.githubusercontent.com/Laurzya/Laurzya-boot-releases/main/1.3.0/laurzya-boot-1.3.0.tgz
-su root -c "pkg_add -r -D unsigned ./laurzya-boot-1.3.0.tgz"
+ftp https://raw.githubusercontent.com/Laurzya/Laurzya-boot-releases/main/1.3.2/laurzya-boot-1.3.2.tgz
+su root -c "pkg_add -r -D unsigned ./laurzya-boot-1.3.2.tgz"
 ```
 
 Moteur de démarrage : Ventoy (GPL v3), téléchargé par l'application depuis son dépôt officiel. © 2026 Laurzya.
