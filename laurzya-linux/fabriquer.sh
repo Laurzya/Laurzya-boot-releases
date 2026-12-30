@@ -39,7 +39,11 @@ cat > "$RACINE/lance.sh" <<L
 #!/bin/bash
 cd $P && ./build.sh > $J 2>&1; C=\$?
 I=\$(ls -1t $SORTIE/*.iso 2>/dev/null | head -n1)
-if [ \$C = 0 ] && [ -f "\$I" ]; then echo "\$I" > $RACINE/.iso; echo $NUM > $RACINE/.faite; else echo $NUM > $RACINE/.ratee; fi
+if [ \$C = 0 ] && [ -f "\$I" ]; then
+    # ISO reussie : les anciennes s'en vont (rien d'autre n'est touche dans ce dossier)
+    for f in $SORTIE/laurzya-linux-*-amd64.iso; do [ "\$f" = "\$I" ] || rm -f "\$f" "\$f.sha256"; done
+    echo "\$I" > $RACINE/.iso; echo $NUM > $RACINE/.faite
+else echo $NUM > $RACINE/.ratee; fi
 L
 systemctl reset-failed "$U" 2>/dev/null
 systemd-run --quiet --unit="$U" --setenv=HOME=/root --setenv=LAURZYA_OUT=$SORTIE --property=Nice=10 bash "$RACINE/lance.sh" || { echo "ERREUR au lancement"; exit 1; }
