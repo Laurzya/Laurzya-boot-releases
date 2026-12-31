@@ -27,17 +27,22 @@ read -r -s -p "Access Key ID (rien ne s'affiche, c'est normal) : " K; echo
 read -r -s -p "Secret Access Key (rien ne s'affiche, c'est normal) : " S; echo
 K=$(printf %s "$K" | tr -d '[:space:]'); S=$(printf %s "$S" | tr -d '[:space:]')
 [ -n "$K" ] && [ -n "$S" ] || { echo "PROBLEME : une des deux cles est vide."; exit 1; }
+# NO_HEAD : le rclone de Debian 13 demande sinon une « version » du fichier, que R2 ne connait pas (erreur 501)
 export RCLONE_CONFIG=/dev/null RCLONE_CONFIG_R2_TYPE=s3 RCLONE_CONFIG_R2_PROVIDER=Cloudflare RCLONE_CONFIG_R2_REGION=auto RCLONE_CONFIG_R2_ACL=private \
-       RCLONE_CONFIG_R2_NO_CHECK_BUCKET=true RCLONE_CONFIG_R2_ENDPOINT="$A" RCLONE_CONFIG_R2_ACCESS_KEY_ID="$K" RCLONE_CONFIG_R2_SECRET_ACCESS_KEY="$S"
+       RCLONE_CONFIG_R2_NO_CHECK_BUCKET=true RCLONE_CONFIG_R2_NO_HEAD=true RCLONE_CONFIG_R2_ENDPOINT="$A" RCLONE_CONFIG_R2_ACCESS_KEY_ID="$K" RCLONE_CONFIG_R2_SECRET_ACCESS_KEY="$S"
 unset K S
 R="r2:$ESPACE"
 E=$(rclone lsf "$R" --retries 1 2>&1 >/dev/null) || { echo "PROBLEME : Cloudflare refuse la cle ou l'espace $ESPACE n'existe pas. Rien n'a ete envoye."; echo "$E" | grep -oE 'AccessDenied|InvalidAccessKeyId|SignatureDoesNotMatch|NoSuchBucket|Unauthorized|StatusCode: [0-9]+|no such host' | sort -u; exit 1; }
 echo "OK      cle acceptee"
 
 echo "== 3/4 Envoi (quelques minutes, ne ferme pas la fenetre)"
-rclone copyto "$ISO" "$R/$NOM" --s3-chunk-size 64M --s3-upload-concurrency 4 --s3-upload-cutoff 64M --progress --stats-one-line --stats 5s ||
-    { echo; echo "PROBLEME : envoi interrompu. Relance la meme commande."; exit 1; }
-echo
+ICI=$(stat -c %s "$ISO"); LA=$(rclone lsf "$R" --format ps --separator ' ' | awk -v n="$NOM" '$1==n {print $2}')
+if [ "$LA" = "$ICI" ]; then echo "DEJA    l'ISO est deja chez Cloudflare, elle n'est pas renvoyee"
+else
+    rclone copyto "$ISO" "$R/$NOM" --s3-chunk-size 64M --s3-upload-concurrency 4 --s3-upload-cutoff 64M --progress --stats-one-line --stats 5s ||
+        { echo; echo "PROBLEME : envoi interrompu. Relance la meme commande."; exit 1; }
+    echo; echo "OK      ISO envoyee"
+fi
 echo "$SHA  $NOM" | rclone rcat "$R/$NOM.sha256" || { echo "PROBLEME : empreinte non envoyee. Relance la meme commande."; exit 1; }
 
 echo "== 4/4 Relecture du fichier chez Cloudflare (quelques minutes)"
